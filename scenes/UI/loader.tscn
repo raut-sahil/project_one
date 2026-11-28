@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://cxegb5cgmmisi"]
+
+[ext_resource type="Script" uid="uid://rrxaxro152bl" path="res://scripts/UI/loader.gd" id="1_1yrwv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8brnq"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.86467505, 0.86467516, 0.864675, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1yrwv"]
+bg_color = Color(0.91228896, 0.9122889, 0.91228884, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Loader" type="Control" unique_id=1882527604 groups=["loader"]]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1yrwv")
+target_scene_path = "uid://c8q1m4v5n3p6x"
+
+[node name="Bg" type="ColorRect" parent="." unique_id=1279887048]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.10747976, 0.10747973, 0.10747973, 1)
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=255908142]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 999.0
+offset_right = 1872.0
+offset_bottom = 1029.0
+theme_override_styles/background = SubResource("StyleBoxFlat_8brnq")
+theme_override_styles/fill = SubResource("StyleBoxFlat_1yrwv")
+step = 0.1
+value = 50.0
+rounded = true
+show_percentage = false
+
+[node name="Label" type="Label" parent="." unique_id=945124442]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 959.0
+offset_right = 271.0
+offset_bottom = 982.0
+text = "Loading..."

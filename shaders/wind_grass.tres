@@ -1,0 +1,53 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b4lr8jmejpa8t"]
+
+[ext_resource type="Shader" uid="uid://cybl5s6nshami" path="res://shaders/wind_grass.gdshader" id="1"]
+[ext_resource type="Texture2D" uid="uid://cvdncgjypr0t3" path="res://assets/textures/wind_texture/q1nwt9lf.png" id="2_3i7c6"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_3i7c6"]
+noise_type = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_bcpyl"]
+noise = SubResource("FastNoiseLite_3i7c6")
+
+[resource]
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/bottom_color = Color(0.30766088, 0.39271593, 0.2651231, 1)
+shader_parameter/top_color = Color(0.22593498, 0.30743045, 0.21236452, 1)
+shader_parameter/color_variation_1 = Color(0.7717833, 0.8189784, 0.56815314, 1)
+shader_parameter/noise_variation_1 = SubResource("NoiseTexture2D_bcpyl")
+shader_parameter/Noise1Scale = 64.0
+shader_parameter/color_variation_2 = Color(0.28235295, 0.38039216, 0.2784314, 1)
+shader_parameter/noise_variation_2 = SubResource("NoiseTexture2D_bcpyl")
+shader_parameter/Noise2Scale = 32.0
+shader_parameter/windSpeed = 0.05
+shader_parameter/windDis = 0.2
+shader_parameter/noiseStrength = 0.5
+shader_parameter/displaceStrength = 3.0
+shader_parameter/wind_noise = ExtResource("2_3i7c6")
+shader_parameter/windNoiseScale = 256.0
+shader_parameter/windNoisePanSpeed = Vector2(0.05, 0.05)
+shader_parameter/noiseFloor = 0.3
+shader_parameter/wind_noise_scale_strength = 1.0
+shader_parameter/wind_shadow_color = Color(0.32156864, 0.41568628, 0.27058825, 1)
+shader_parameter/wind_shadow_strength = 0.4
+shader_parameter/flatten_shadow_strength = 0.7
+shader_parameter/wind_shadow_displacement_threshold = 0.5
+shader_parameter/wind_shadow_smoothing = 1.0
+shader_parameter/flatten_radius = 0.75
+shader_parameter/flatten_strength = 3.0
+shader_parameter/flatten_floor = 0.3
+shader_parameter/grass_hole_radius = 2.5
+shader_parameter/grass_hole_softness = 0.25
+shader_parameter/combined_noise_min_scale = 0.5
+shader_parameter/combined_noise_max_scale = 1.5
+shader_parameter/invert_combined_noise = false
+shader_parameter/base_lean = 1.25
+shader_parameter/base_lean_random = 1.0
+shader_parameter/wind_min_fraction = 0.35
+shader_parameter/debug_show_wind_noise = false
+shader_parameter/debug_show_combined_noise = false
+shader_parameter/ambient_floor = 0.15
+shader_parameter/shadow_ambient = Color(0.38, 0.45, 0.58, 1)
+shader_parameter/light_strength = 0.7
+shader_parameter/push_strength = 0.6

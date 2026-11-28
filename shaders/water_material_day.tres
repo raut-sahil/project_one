@@ -1,0 +1,65 @@
+[gd_resource type="ShaderMaterial" format=4 uid="uid://cvlyodurd7qdk"]
+
+[ext_resource type="Shader" uid="uid://c8gokhc5mqh22" path="res://shaders/stylized_water_v3.gdshader" id="1_sdjee"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_58gk3"]
+noise_type = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_to7gp"]
+noise = SubResource("FastNoiseLite_58gk3")
+seamless = true
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_sdjee")
+shader_parameter/shore_color = Color(0.22806036, 0.2785166, 0.18753356, 1)
+shader_parameter/shallow_color = Color(1.2032688e-06, 0.35927132, 0.41899663, 0.21176471)
+shader_parameter/deep_color = Color(6.617978e-08, 0.11956734, 0.18172067, 1)
+shader_parameter/shore_width = 10.0
+shader_parameter/depth_distance = 5.0
+shader_parameter/color_steps = 5.0
+shader_parameter/step_softness = 0.25
+shader_parameter/shore_opacity = 0.45
+shader_parameter/shallow_opacity = 0.6
+shader_parameter/deep_opacity = 1.0
+shader_parameter/noise_tex = SubResource("NoiseTexture2D_to7gp")
+shader_parameter/wave_height = 0.08
+shader_parameter/wave_speed = 0.9
+shader_parameter/wave_frequency = 0.5
+shader_parameter/normal_strength = 0.5
+shader_parameter/refract_strength = 0.03
+shader_parameter/line_color = Color(1, 1, 1, 1)
+shader_parameter/ripple_scale = 0.05
+shader_parameter/flow_a = Vector2(0.02, 0.01)
+shader_parameter/flow_b = Vector2(-0.015, 0.02)
+shader_parameter/line_width = 0.025
+shader_parameter/line_strength = 0.35
+shader_parameter/foam_color = Color(1, 1, 1, 1)
+shader_parameter/foam_distance = 0.545
+shader_parameter/foam_wobble = 0.35
+shader_parameter/foam_scale = 0.2
+shader_parameter/foam_speed = 0.04
+shader_parameter/foam_pulse = 0.3
+shader_parameter/foam_pulse_speed = 1.2
+shader_parameter/foam_edge_softness = 0.06
+shader_parameter/foam_holes = 0.25
+shader_parameter/ring_speed = 0.18
+shader_parameter/ring_width = 0.07
+shader_parameter/ring_reach = 2.0
+shader_parameter/ripples = PackedVector4Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/ripple_time = 0.725
+shader_parameter/ripple_wave_speed = 1.8
+shader_parameter/ripple_freq = 8.0
+shader_parameter/ripple_width = 0.55
+shader_parameter/ripple_decay = 1.0
+shader_parameter/ripple_life = 3.5
+shader_parameter/ripple_normal_strength = 0.06
+shader_parameter/ripple_foam_strength = 0.7
+shader_parameter/sun_dir = Vector3(0.4, 0.7, 0.3)
+shader_parameter/shininess = 200.0
+shader_parameter/spec_threshold = 0.5
+shader_parameter/spec_strength = 0.8
+shader_parameter/spec_fade_start = 40.0
+shader_parameter/spec_fade_end = 160.0
+shader_parameter/fresnel_power = 3.0
+shader_parameter/fresnel_strength = 0.35

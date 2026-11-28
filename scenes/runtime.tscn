@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dyfmi7lsujy1y"]
+
+[ext_resource type="PackedScene" uid="uid://cxegb5cgmmisi" path="res://scenes/UI/loader.tscn" id="1_u3pyt"]
+
+[node name="Runtime" type="Node3D" unique_id=2091992265]
+
+[node name="Loader" parent="." unique_id=1882527604 instance=ExtResource("1_u3pyt")]
+target_scene_path = "uid://c8q1m4v5n3p6x"

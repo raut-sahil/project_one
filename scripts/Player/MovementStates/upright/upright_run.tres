@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="MovementState" format=3 uid="uid://cafagnwx8nkd0"]
+
+[ext_resource type="Script" uid="uid://8u6o5rbpqvdg" path="res://scripts/Player/movement_state.gd" id="1_cscww"]
+
+[resource]
+script = ExtResource("1_cscww")
+id = 2
+movement_speed = 20.0
+acceleration = 5.0

@@ -1,0 +1,65 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://fwbecbp4kccd"]
+
+[ext_resource type="Shader" uid="uid://cyomhxx7j2h2r" path="res://shaders/stylized_night_sky.gdshader" id="1_b06f2"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_eugqa"]
+noise_type = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_uavib"]
+noise = SubResource("FastNoiseLite_eugqa")
+seamless = true
+
+[resource]
+shader = ExtResource("1_b06f2")
+shader_parameter/noise_tex = SubResource("NoiseTexture2D_uavib")
+shader_parameter/night_life_speed = 0.05
+shader_parameter/night_life_region_scale = 0.18
+shader_parameter/night_erosion_amount = 0.35
+shader_parameter/night_cover_dead = 0.86
+shader_parameter/night_dying_softness = 0.3
+shader_parameter/zenith_color = Color(0.015285735, 0.024072284, 0.059033565, 1)
+shader_parameter/upper_color = Color(0.040208943, 0.056302525, 0.11486948, 1)
+shader_parameter/mid_color = Color(0.025939245, 0.088490136, 0.15264523, 1)
+shader_parameter/horizon_cool_color = Color(0.08725386, 0.16213813, 0.27595425, 1)
+shader_parameter/glow_pink_color = Color(0.08627451, 0.16078432, 0.27450982, 1)
+shader_parameter/glow_warm_color = Color(0.13754725, 0.2794672, 0.43599004, 1)
+shader_parameter/ground_color = Color(0.03, 0.06, 0.07, 1)
+shader_parameter/glow_dir = Vector3(-1, 0, 0.3)
+shader_parameter/glow_spread = 2.0
+shader_parameter/glow_height = 0.55
+shader_parameter/glow_warm_height = 0.18
+shader_parameter/glow_strength = 1.0
+shader_parameter/band_normal = Vector3(2.4, 0.3, 0.75)
+shader_parameter/band_width = 0.175
+shader_parameter/neb_scale = 0.745
+shader_parameter/neb_strength = 1.0
+shader_parameter/neb_blue = Color(3.5616756e-06, 0.51318747, 0.69102424, 1)
+shader_parameter/neb_pink = Color(1, 0.44514936, 0.7356012, 1)
+shader_parameter/neb_core = Color(1, 0.75, 0.9, 1)
+shader_parameter/small_star_scale = 512.0
+shader_parameter/small_star_density = 0.001
+shader_parameter/small_star_size = 0.005
+shader_parameter/small_star_brightness = 1.0
+shader_parameter/sparkle_star_scale = 64.0
+shader_parameter/sparkle_star_density = 0.005
+shader_parameter/sparkle_star_size = 0.001
+shader_parameter/sparkle_arm_length = 0.005
+shader_parameter/sparkle_arm_thickness = 0.0006
+shader_parameter/sparkle_brightness = 1.4
+shader_parameter/twinkle_speed = 2.0
+shader_parameter/cloud_light_color = Color(0.505508, 0.52701396, 0.52168906, 1)
+shader_parameter/cloud_dark_color = Color(0.2016393, 0.4724455, 0.6832777, 1)
+shader_parameter/cloud_scale = 0.5
+shader_parameter/cloud_speed = Vector2(0.004, 0.0015)
+shader_parameter/cloud_cover = 0.58
+shader_parameter/cloud_softness = 0.22
+shader_parameter/cloud_opacity = 0.55
+shader_parameter/shoot_strength = 1.5
+shader_parameter/shoot_duration = 1.1
+shader_parameter/shoot_length = 0.5
+shader_parameter/shoot_tail = 0.5
+shader_parameter/shoot_width = 0.001
+shader_parameter/shoot_color = Color(1, 0.95, 0.88, 1)
+shader_parameter/shoot_period_a = 6.3
+shader_parameter/shoot_period_b = 9.1
+shader_parameter/shoot_period_c = 13.7

@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://shaders/sky_clouds.gdshader" id="1_sky_clouds"]
+
+[resource]
+shader = ExtResource("1_sky_clouds")
+shader_parameter/sky_top_color = Color(0.2, 0.5, 1, 1)
+shader_parameter/sky_horizon_color = Color(0.6, 0.8, 1, 1)
+shader_parameter/sky_bottom_color = Color(0.8, 0.9, 1, 1)
+shader_parameter/sun_color = Color(1, 0.95, 0.8, 1)
+shader_parameter/sun_size = 0.08
+shader_parameter/sun_blur = 0.08
+shader_parameter/sun_intensity = 2.0
+shader_parameter/cloud_color = Color(1, 1, 1, 1)
+shader_parameter/cloud_shadow_color = Color(0.5, 0.6, 0.8, 1)
+shader_parameter/cloud_speed = 0.15
+shader_parameter/cloud_scale = 25.0
+shader_parameter/cloud_density = 0.6
+shader_parameter/cloud_thickness = 1.2
+shader_parameter/cloud_height = 0.25
+shader_parameter/cloud_softness = 0.5
+shader_parameter/cloud_speed_2 = 0.08
+shader_parameter/cloud_scale_2 = 40.0
+shader_parameter/cloud_density_2 = 0.4
+shader_parameter/time_scale = 1.0

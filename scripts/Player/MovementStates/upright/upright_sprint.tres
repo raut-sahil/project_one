@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MovementState" format=3 uid="uid://c02mq447kp5yw"]
+
+[ext_resource type="Script" uid="uid://8u6o5rbpqvdg" path="res://scripts/Player/movement_state.gd" id="1_ena61"]
+
+[resource]
+script = ExtResource("1_ena61")
+id = 3
+movement_speed = 25.0
+acceleration = 4.0
+camera_fov = 85.0
+animation_speed = 1.5

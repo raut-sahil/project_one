@@ -1,0 +1,25 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dkuhe5if78uk4"]
+
+[ext_resource type="Texture2D" uid="uid://wl83vjqogk24" path="res://assets/textures/ground_texture/2K/ground_tiles_07_2k/ground_tiles_07_color_2k.png" id="1_22p6r"]
+[ext_resource type="Texture2D" uid="uid://ca8wi13vax480" path="res://assets/textures/ground_texture/2K/ground_tiles_07_2k/ground_tiles_07_ambientocclusion_2k.png" id="2_ipp7d"]
+[ext_resource type="Texture2D" uid="uid://c4ufvgra4gekl" path="res://assets/textures/ground_texture/2K/ground_tiles_07_2k/ground_tiles_07_height_2k.png" id="3_86cv8"]
+[ext_resource type="Texture2D" uid="uid://blcm66jxtkwk2" path="res://assets/textures/ground_texture/2K/ground_tiles_07_2k/ground_tiles_07_normal_dx_2k.png" id="4_22p6r"]
+[ext_resource type="Texture2D" uid="uid://cshav7bp5ja5p" path="res://assets/textures/ground_texture/2K/ground_tiles_07_2k/ground_tiles_07_roughness_2k.png" id="5_2mjfj"]
+
+[resource]
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = ExtResource("1_22p6r")
+metallic_specular = 0.0
+roughness = 0.6
+roughness_texture = ExtResource("5_2mjfj")
+normal_enabled = true
+normal_scale = 8.0
+normal_texture = ExtResource("4_22p6r")
+ao_enabled = true
+ao_texture = ExtResource("2_ipp7d")
+ao_on_uv2 = true
+heightmap_enabled = true
+heightmap_texture = ExtResource("3_86cv8")
+uv1_scale = Vector3(5, 5, 5)
+uv1_triplanar_sharpness = 1e-05

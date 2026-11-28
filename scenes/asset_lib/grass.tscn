@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c2bve1q8mq3fc"]
+
+[ext_resource type="Texture2D" uid="uid://bw8litgqtaqk1" path="res://assets/grass/Textures/grass_01/diffus.tga" id="1_evx32"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_dfabd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_25rqq"]
+transparency = 1
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_evx32")
+
+[node name="GrassMesh_01" type="MeshInstance3D" unique_id=1888367511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("QuadMesh_dfabd")
+surface_material_override/0 = SubResource("StandardMaterial3D_25rqq")
+
+[node name="GrassMesh_02" type="MeshInstance3D" parent="." unique_id=1061374100]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("QuadMesh_dfabd")
+surface_material_override/0 = SubResource("StandardMaterial3D_25rqq")
